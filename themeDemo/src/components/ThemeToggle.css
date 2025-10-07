@@ -1,0 +1,88 @@
+.theme-controls {
+  background: var(--card-bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin: 1rem 0;
+}
+.theme-section {
+  margin-bottom: 1.5rem;
+}
+
+.theme-section:last-child {
+  margin-bottom: 0;
+}
+
+.theme-section h3 {
+  margin: 0 0 1rem 0;
+  color: var(--text-color);
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.mode-toggle {
+  width: 100%;
+  background: var(--primary-color);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.mode-toggle:hover {
+  background: var(--primary-hover);
+}
+
+.mode-icon {
+  font-size: 1.5rem;
+}
+
+.mode-text {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.color-options {
+  display: flex;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.color-button {
+  padding: 0.75rem 1rem;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  flex: 1;
+  min-width: 80px;
+}
+
+.color-button:hover {
+  opacity: 0.8;
+}
+
+.color-button.active {
+  border-color: white;
+  box-shadow: 0 0 0 2px var(--text-color);
+}
+
+@media (max-width: 768px) {
+  .theme-controls {
+    padding: 1rem;
+  }
+
+  .color-options {
+    flex-direction: column;
+  }
+
+  .color-button {
+    min-width: auto;
+  }
+}
